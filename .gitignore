@@ -1,0 +1,8 @@
+# Local-only working instructions (contain private context; never publish)
+CLAUDE.md
+CLAUDE.local.md
+.DS_Store
+# Large local checkouts and build trees
+/third_party/
+/build*/
+*.o
