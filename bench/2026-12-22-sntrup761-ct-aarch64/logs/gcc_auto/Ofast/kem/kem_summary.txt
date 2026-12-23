@@ -1,0 +1,7 @@
+========================================
+Compiled with: -Ofast
+Compiler version: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Architecture: aarch64
+========================================
+
+Testing sntrup761 ... PASS

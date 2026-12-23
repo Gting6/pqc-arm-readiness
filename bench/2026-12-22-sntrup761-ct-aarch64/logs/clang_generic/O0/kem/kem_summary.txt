@@ -1,0 +1,8 @@
+========================================
+Compiled with: -O0
+Compiler version: Ubuntu clang version 21.1.8 (6ubuntu1)
+Architecture: aarch64
+========================================
+
+Testing sntrup761 ... FAIL
+  → Found 1 warnings

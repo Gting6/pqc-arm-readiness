@@ -6,3 +6,7 @@ CLAUDE.local.md
 /third_party/
 /build*/
 *.o
+
+# Private working notes, not part of the repo
+/plan/
+/learn/

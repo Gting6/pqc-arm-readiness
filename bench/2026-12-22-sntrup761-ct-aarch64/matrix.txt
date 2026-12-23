@@ -1,0 +1,26 @@
+gcc generic -O0: Testing sntrup761 ... PASS
+gcc generic -O1: Testing sntrup761 ... PASS
+gcc generic -O2: Testing sntrup761 ... PASS
+gcc generic -O3: Testing sntrup761 ... PASS
+gcc generic -Os: Testing sntrup761 ... PASS
+gcc generic -Ofast: Testing sntrup761 ... PASS
+gcc auto -O0: Testing sntrup761 ... PASS
+gcc auto -O1: Testing sntrup761 ... PASS
+gcc auto -O2: Testing sntrup761 ... PASS
+gcc auto -O3: Testing sntrup761 ... PASS
+gcc auto -Os: Testing sntrup761 ... PASS
+gcc auto -Ofast: Testing sntrup761 ... PASS
+clang generic -O0: Testing sntrup761 ... FAIL
+clang generic -O1: Testing sntrup761 ... FAIL
+clang generic -O2: Testing sntrup761 ... FAIL
+clang generic -O3: Testing sntrup761 ... FAIL
+clang generic -Os: Testing sntrup761 ... FAIL
+clang generic -Ofast: Testing sntrup761 ... FAIL
+clang auto -O0: Testing sntrup761 ... FAIL
+clang auto -O1: Testing sntrup761 ... FAIL
+clang auto -O2: Testing sntrup761 ... FAIL
+clang auto -O3: Testing sntrup761 ... FAIL
+clang auto -Os: Testing sntrup761 ... FAIL
+clang auto -Ofast: Testing sntrup761 ... FAIL
+
+[exited with code 0]
