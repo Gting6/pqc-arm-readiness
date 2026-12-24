@@ -90,14 +90,14 @@ It is **no longer the fastest** sntrup761 multiplier on Neon. It is the base tha
 |---|---|---|
 | This paper (ACNS 2024) | Good–Rader–Bruun | 39,788 |
 | Hwang, ACISP 2024 ([ePrint 2023/604](https://eprint.iacr.org/2023/604)) | Truncated Rader's FFT in place of Rader | 30,912 (1.29×); Apple M1 Pro 6,697 (1.36×) |
-| Chiu, NTU master's thesis 2025 ([doi:10.6342/NTU202501941](https://tdr.lib.ntu.edu.tw/retrieve/f51eeee4-9e4c-4855-9bd2-cf910c1b3d7d/ntu-113-2.pdf)) | CRT using a monomial factor x^m; binary formally verified with CryptoLine | 26,772 vs. 31,987 for ACISP in their own measurement (1.19×); 1.30× on A53, 1.24× on A76 |
+| Chiu, Yang, Wang, "A New Trick for Polynomial Multiplication", TCHES 2025(4) ([doi:10.46586/tches.v2025.i4.795-816](https://doi.org/10.46586/tches.v2025.i4.795-816)); first in Chiu's NTU master's thesis 2025 ([doi:10.6342/NTU202501941](https://tdr.lib.ntu.edu.tw/retrieve/f51eeee4-9e4c-4855-9bd2-cf910c1b3d7d/ntu-113-2.pdf)) | CRT using a monomial factor x^m; binary formally verified with CryptoLine | 26,772 vs. 31,987 for ACISP in their own measurement (1.19×); 1.30× on A53, 1.24× on A76 |
 
 - ACISP 2024 also reports 1.99–2.16× over [BBCT22] on AVX2 (Haswell 12,760 vs. 25,356 cycles), and full-scheme Neon
   gains of 6.6% (encaps) and 15.1% (decaps) on A72 over this paper.
 - Keygen inversion: "Jumping for Bernstein–Yang Inversion" ([ePrint 2024/644](https://eprint.iacr.org/2024/644))
   targets Neon inversion for sntrup761 and reports up to 64% lower keygen time (from the abstract; full paper not
   read yet).
-- Unverified: whether the thesis result has been published at a venue.
+- Update 2026-12-23: the thesis result is published at TCHES 2025(4) (pages 795–816); earlier this note said the venue was unverified.
 - Context: OpenSSH 10.0 (April 2025) made the ML-KEM hybrid its default key exchange. sntrup761 is still supported
   but no longer the default, which lowers the deployment weight of this line of work.
 
@@ -113,7 +113,7 @@ It is **no longer the fastest** sntrup761 multiplier on Neon. It is the base tha
 
 1. On a core with several multiply-capable SIMD pipes, does the trade "fewer base multiplications, more expensive
    butterflies" (Bruun over Nussbaumer) still pay off?
-2. The monomial-factor trick (Chiu 2025) and truncated Rader (ACISP 2024) attack different parts of the transform.
+2. The monomial-factor trick (Chiu et al., TCHES 2025) and truncated Rader (ACISP 2024) attack different parts of the transform.
    Are they composable?
 3. If a constant-time tool flags a Neon multiply on secret data, is that a real risk on any shipping Arm server core,
    or a limitation of the tool's model?
